@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; media-src blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Film Room</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<header><p class="eyebrow">LOCAL VIDEO REVIEW</p><h1>Film Room</h1><p>Review footage, tag plays, and export clips. Your video stays on this device.</p></header>
+<section aria-labelledby="video-heading"><h2 id="video-heading">Footage</h2><label for="file">Choose a video</label> <input id="file" type="file" accept="video/*">
+<video id="video" controls playsinline preload="metadata"></video></section>
+<section aria-labelledby="tag-heading"><h2 id="tag-heading">Tag plays</h2>
+<form id="tag-form"><label for="tag">Tag label</label> <input id="tag" maxlength="80" placeholder="e.g. Fast break"><button id="add" disabled>Add at playhead</button></form>
+<p class="help">Shortcuts outside a field or button: Space plays or pauses. 1–9 add a timestamped tag.</p>
+<ol id="tags"></ol><button id="csv" disabled>Download tags CSV</button></section>
+<section aria-labelledby="clip-heading"><h2 id="clip-heading">Clip range</h2>
+<div class="row"><div><label for="start">Start (seconds)</label><input id="start" type="number" min="0" step="0.01" value="0"><button id="set-start" disabled>Use playhead</button></div>
+<div><label for="end">End (seconds)</label><input id="end" type="number" min="0" step="0.01" value="0"><button id="set-end" disabled>Use playhead</button></div></div>
+<p><button id="preview" disabled>Preview range</button> <button id="export" disabled>Export WebM</button> <button id="cancel" hidden>Cancel export</button></p>
+<p class="help">Export uses browser recording in real time. Keep this tab open and active. Clip boundaries are approximate.</p></section>
+<p id="status" role="status" aria-live="polite"></p>
+</main><script type="module" src="app.mjs"></script>
+</html>

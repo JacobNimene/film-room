@@ -1,0 +1,21 @@
+:root{color-scheme:dark;font:16px/1.55 system-ui,sans-serif;background:#101319;color:#f0f4ff}
+*{box-sizing:border-box}
+main{max-width:920px;margin:auto;padding:20px clamp(12px,4vw,40px) 44px}
+header{border-left:4px solid #8ad9c3;padding-left:18px;margin:20px 0 26px}
+h1,h2,p{margin:.4em 0}
+h1{font-size:clamp(2rem,8vw,3.4rem);line-height:1;letter-spacing:-.045em}
+h2{font-size:1.18rem}
+.eyebrow{color:#8ad9c3;font-size:.75rem;font-weight:800;letter-spacing:.17em}
+section{margin-bottom:14px;padding:clamp(12px,3vw,22px);background:#1b2130;border:1px solid #353f54;border-radius:12px}
+video{display:block;width:100%;max-height:55vh;margin-top:12px;background:#0c0e14;border-radius:8px;aspect-ratio:16/9}
+input,button{font:inherit;color:inherit;border:1px solid #65708a;background:#151a25;border-radius:6px;padding:6px 10px;max-width:100%}
+button{cursor:pointer;background:#2b3550}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:2px solid #8ad9c3;outline-offset:2px}
+.help{color:#bac5da;font-size:.9rem}
+.row,form,li{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.row>div{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+input[type=number]{width:7em}
+ol{list-style:none;padding:0}
+li{margin:4px 0}
+#status{color:#99e3ce;min-height:1.6em}
